@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Toy - Netta</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b0014;
+            --pink: #ff007f;
+            --purple: #7b2cff;
+            --yellow: #ffe600;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1a002b, #000);
+            color: white;
+        }
+
+        header {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)),
+                url("https://upload.wikimedia.org/wikipedia/commons/3/3e/Netta_Barzilai_Eurovision_2018.jpg") center/cover;
+        }
+
+        header h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 6rem;
+            letter-spacing: 8px;
+            background: linear-gradient(90deg, var(--pink), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            margin-top: 10px;
+            opacity: 0.7;
+            font-size: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--glass);
+            border-radius: 20px;
+            padding: 25px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 0 40px rgba(255, 0, 127, 0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h2 {
+            color: var(--yellow);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .quote {
+            font-size: 2rem;
+            text-align: center;
+            margin: 40px 0;
+            color: var(--yellow);
+            font-weight: 600;
+        }
+
+        .player {
+            position: relative;
+            padding-bottom: 56.25%;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .player iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            filter: brightness(1.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>TOY</h1>
+            <p>by Netta • bold • different • powerful</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <p class="quote">“I’m not your toy”</p>
+
+        <div class="grid">
+
+            <div class="card">
+                <h2>Sobre</h2>
+                <p>
+                    "Toy" quebra padrões com uma estética ousada e uma mensagem direta.
+                    Não tenta agradar, impõe presença.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Mensagem</h2>
+                <p>
+                    A música reforça autoestima e independência.
+                    Ser diferente não é fraqueza, é poder.
+                </p>
+            </div>
+
+        </div>
+
+        <div style="margin-top:40px;" class="card">
+            <h2>Ouça agora</h2>
+
+            <div class="player">
+                <iframe src="https://www.youtube.com/embed/CziHrYYSyPc" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div style="margin-top:40px;" class="card">
+            <h2>Visual</h2>
+
+            <div class="gallery">
+                <img src="netta 2.webp">
+                <img src="netta 3.webp">
+                <img src="netta 4.webp">
+                <img src="netta 5.jpg">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Você não é brinquedo de ninguém 💜</p>
+        <p>Aja Maria Depósito de Porra 💜</p>
+    </footer>
+
+</body>
+
+</html>
